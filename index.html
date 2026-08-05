@@ -1,0 +1,73 @@
+<!doctype html>
+<html lang="ko">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="살림히어로가 직접 고른 생활 추천템을 영상 번호로 빠르게 찾아보세요.">
+  <meta name="theme-color" content="#102a43">
+  <title>살림히어로 | 생활이 쉬워지는 선택</title>
+  <link rel="stylesheet" href="style.css">
+  <script src="products.js" defer></script>
+  <script src="script.js" defer></script>
+</head>
+<body>
+  <a class="skip-link" href="#products">상품 목록으로 건너뛰기</a>
+  <header class="hero">
+    <div class="hero__inner">
+      <a class="brand" href="./" aria-label="살림히어로 홈">
+        <span class="brand__mark" aria-hidden="true">H</span>
+        <span>살림히어로</span>
+      </a>
+      <div class="hero__copy">
+        <p class="eyebrow">SALRIMHERO PICK</p>
+        <h1>생활이 쉬워지는<br><em>작은 발견</em></h1>
+        <p>영상에서 본 살림템, 번호만 입력하면 바로 찾을 수 있어요.</p>
+      </div>
+      <form class="search" id="searchForm" role="search">
+        <label for="searchInput">영상 속 상품 번호 검색</label>
+        <div class="search__box">
+          <span aria-hidden="true">⌕</span>
+          <input id="searchInput" type="search" inputmode="numeric" autocomplete="off" placeholder="예: 1 또는 상품명 입력">
+          <button type="button" id="clearSearch" aria-label="검색어 지우기" hidden>×</button>
+        </div>
+      </form>
+    </div>
+  </header>
+
+  <main class="main">
+    <section class="toolbar" aria-labelledby="productTitle">
+      <div>
+        <p class="section-kicker">HERO'S CHOICE</p>
+        <h2 id="productTitle">추천 살림템</h2>
+      </div>
+      <p class="result-count" aria-live="polite"><strong id="resultCount">0</strong>개의 상품</p>
+    </section>
+
+    <nav class="filters" aria-label="상품 카테고리">
+      <button class="filter is-active" data-category="전체" aria-pressed="true">전체</button>
+      <button class="filter" data-category="주방" aria-pressed="false">🍳 주방</button>
+      <button class="filter" data-category="욕실" aria-pressed="false">🛁 욕실</button>
+      <button class="filter" data-category="건강" aria-pressed="false">💪 건강</button>
+      <button class="filter" data-category="차량" aria-pressed="false">🚗 차량</button>
+      <button class="filter" data-category="생활" aria-pressed="false">🏠 생활</button>
+    </nav>
+
+    <section id="products" class="product-grid" aria-label="상품 목록"></section>
+    <section id="emptyState" class="empty" hidden>
+      <span aria-hidden="true">🔎</span>
+      <h2>찾는 상품이 아직 없어요</h2>
+      <p>영상 번호나 상품명을 다시 확인해 주세요.</p>
+      <button id="resetButton" type="button">전체 상품 보기</button>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="footer__inner">
+      <div class="footer__brand"><span aria-hidden="true">H</span> 살림히어로</div>
+      <p>생활을 바꾸는 작은 발견</p>
+      <p class="disclosure">이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.</p>
+      <small>© <span id="year"></span> SALRIMHERO. All rights reserved.</small>
+    </div>
+  </footer>
+</body>
+</html>
