@@ -15,5 +15,13 @@ const PRODUCTS = [
     badge: "NEW",
     description: "욕실의 물기와 얼룩을 빠르게 정리하는 깔끔한 청소 도구",
     link: "https://link.coupang.com/a/fVX2n1rdKu"
+  },
+  {
+    no: 3,
+    name: "레인보우샵 과탄산소다 프리미엄 산소계 표백제",
+    category: "생활",
+    badge: "NEW",
+    description: "흰옷과 찌든 때 세탁에 활용하기 좋은 산소계 표백제",
+    link: "https://link.coupang.com/a/fXC0NikDfg"
   }
 ];
